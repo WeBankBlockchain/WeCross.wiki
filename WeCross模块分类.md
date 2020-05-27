@@ -2,13 +2,13 @@
 
 WeCross将主要功能分为四个模块，分别是通用区块链接口模块（UBI）、异构链互联协议模块（HIP）、可信事务机制模块（TTM）和多边跨域互联模块（MIG）。
 
-Issue中有UBI、HIP、TTM和MIG四个标签，用于标识该Issue涉及哪个模块。
+Issue中有 UBI、HIP、TTM 和 MIG 四个标签，用于标识该 Issue 涉及哪个模块。
 
 ![图片](https://user-images.githubusercontent.com/12828840/82997450-f8bd7500-a038-11ea-861c-ba2b8d98c129.png)
 
 - 通用区块链接口模块
 
-维护多种不同区块链的适配器（Stub），如FISCO BCOS、Hyperledger Fabric的区块链适配器，并跟进各个区块链项目的版本变化，跟进最新变动。
+维护多种不同区块链的适配器（Stub），如 FISCO BCOS、Hyperledger Fabric 的区块链适配器，并跟进各个区块链项目的版本变化，跟进最新变动。
 
 - 异构链互联协议模块
 
