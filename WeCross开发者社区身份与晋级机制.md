@@ -83,3 +83,33 @@ Active Contributor 权利及义务：
 有了这些基础知识之后就可以到我们的 GitHub 上寻找适合的 Issue 了。在标签下选择 'for new contributors' 或 'help wanted'，这两个标签都是对新手比较友好的。如果你对某一个模块特别感兴趣也可以选择模块对应的标签。
 
 我们鼓励大家通过项目测试、文档撰写、上报 bug 等多种形式参与社区。成为 Contributor 之后还可以获得我们的纪念马克杯，现在就来贡献您的第一个 PR 吧！
+
+# 考核和晋升制度
+
+Maintainer 以季度为单位对开发者进行考核
+
+决定开发者是否可由 Active Contributor 晋升为 Reviewer：
+
+- 熟悉代码库
+- 获得至少 2 位 Committer 的提名
+- 已完成一项独立的功能特性开发
+- PR 贡献满足以下任意一点： 
+    - 已合并的 PR 总数超过 10 个
+    - 已合并的 PR 总行数超过 1000 行
+    - 提出 CIP 并得到采纳，超过 3 个
+
+决定开发者是否可由 Reviewer 晋升为 Committer：
+
+- 表现出良好的技术判断力
+- 获得至少 2 位 Maintainer 的提名
+- 至少完成两项独立的功能特性开发
+- PR 贡献满足以下至少两点： 
+    - 已合并的 PR 总行数超过 1500 行
+    - 已 Review PR 总数超过 10 个
+    - 已 Review PR 总行数超过 1000 行
+
+开发者在以下情况中会被移除 Active Contributor / Reviewer / Committer 身份：
+
+- 任何身份连续一个季度处于不活跃状态
+- Reviewer 超过一个季度没有 Review 任何 PR
+- 有 2 位以上 Committer 认为 Reviewer 能力不足或活跃度不足
