@@ -1,4 +1,0 @@
-WeCross improvement proposals（WeCross改进建议）作为社区发展的基石，由以下角色构成：Maintainer，Committer，Reviewer，Active Contributor，Contributor。每一个角色在社区中都承担相应的职责，他们是推动WeCross健壮发展的重要成员。
-
-为了让更多的人加入到社区中来，WeCross将主要功能分为多个模块。
-
