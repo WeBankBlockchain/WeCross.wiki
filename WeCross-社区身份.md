@@ -1,4 +1,4 @@
-# WeCross 开发者社区身份
+# WeCross 社区身份
 
 ![图片](https://user-images.githubusercontent.com/12828840/82998161-f60f4f80-a039-11ea-8af4-313a64278364.png)
 
