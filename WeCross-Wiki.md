@@ -4,7 +4,7 @@
 
 [WeCross 模块分类](https://github.com/WeBankFinTech/WeCross/wiki/WeCross-%E6%A8%A1%E5%9D%97%E5%88%86%E7%B1%BB)
 
-[WeCross 工作章程](https://github.com/WeBankFinTech/WeCross/wiki/WeCross-%E5%B7%A5%E4%BD%9C%E7%AB%A0%E7%A8%8B)
+[WeCross 工作流](https://github.com/WeBankFinTech/WeCross/wiki/WeCross-%E5%B7%A5%E4%BD%9C%E6%B5%81)
 
 [WeCross 周会](https://github.com/WeBankFinTech/WeCross/wiki/WeCross-%E5%91%A8%E4%BC%9A)
 
