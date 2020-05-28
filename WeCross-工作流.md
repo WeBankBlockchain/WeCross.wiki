@@ -49,13 +49,13 @@ Issue难度划分为：
 
 ### 开发任务
 
-当选定 Issue 之后需要根据 Issue 的类型以及难度进行后续的工作。对于简单的任务可以直接进行开发，对于复杂的任务先发起[CIP流程]([https://github.com/WeBankFinTech/WeCross/wiki/WeCross-%E5%B7%A5%E4%BD%9C%E7%AB%A0%E7%A8%8B](https://github.com/WeBankFinTech/WeCross/wiki/WeCross-工作章程))，再进行开发。
+当选定 Issue 之后需要根据 Issue 的类型以及难度进行后续的工作。对于简单的任务可以直接进行开发，对于复杂的任务先发起CIP提案，再进行开发。
 
 部分任务可能涉及外部其他组件的修改，比如 WeCross-Stub、WeCross-SDK或者WeCross-Console。对于这类任务，为了保证整个任务的完整性，需要在对应的项目中提交 PR，并且推动测试和合并。
 
 ## 代码贡献流程
 
-非常感谢能有心为WeCross贡献代码！社区开发者都可以针对代码中的BUG、不足和功能点发起 Pull request 来申请对代码的修改。
+非常感谢能有心为WeCross贡献代码！社区开发者都可以针对代码中的Bug、不足和功能点发起 Pull request 来申请对代码的修改。
 
 ### 代码分支策略
 
@@ -75,12 +75,12 @@ WeCross采用[git-flow](https://jeffkreeftmeijer.com/git-flow/)的分支策略�
 - 编写代码以及单元测试，确保所有测试都已通过
 - 提交您的工作，具体格式详见之后的PR规范
 - CI系统会自动测试所有的提交请求，包括单元测试和集成测试；如果CI报错，请根据错误提示完成更改
-- CI通过后，您的PR将会由两名Maintainer进行审核，他们可能会提出一些修改建议：
+- CI通过后，您的PR将会由两名Reviewer进行审核，他们可能会提出一些修改建议：
   - 完成更改后，需要重新审核您的PR
   - 如果PR过期，您可以使用GitHub的`update branch`按钮
   - 如果存在冲突，您可以在本地通过Rebase或者Merge解决，然后强制推送到您的PR分支；您不需要仅为解决冲突而重新审核，但是如果有重大更改，则应该申请重新审核。
 
-- 审核通过后会合并您的PR，感谢您的贡献
+- 审核通过后Maintainer会合并您的PR，感谢您的贡献
 
 
 ### 如何快速参与
