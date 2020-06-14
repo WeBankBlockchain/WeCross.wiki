@@ -26,7 +26,7 @@ WeCross主要包含四个[核心功能模块](https://github.com/WeCross/wiki/%E
 
 - 报告错误和功能请求：如你发现错误、发现不合理的地方需要优化，或想提出功能请求，可以提交[Issue](https://github.com/WeBankFinTech/WeCross/issues)，如果是小问题修复，欢迎顺手提个[PR](https://github.com/WeBankFinTech/WeCross/pulls)。
 
-- 领取可以完成的任务：社区在Issue中提供了一些容易上手的任务，标记为`for new contributors`或者`help wanted`标签，你可以从中领取合适的任务，尝试完成开发，并按照[指引](https://github.com/WeCross/wiki/%E8%B4%A1%E7%8C%AE%E4%BB%A3%E7%A0%81)提交代码。
+- 领取可以完成的任务：社区在Issue中提供了一些容易上手的任务，标记为`help wanted`标签，你可以从中领取合适的任务，尝试完成开发，并按照[指引](https://github.com/WeCross/wiki/%E8%B4%A1%E7%8C%AE%E4%BB%A3%E7%A0%81)提交代码。
 
 - 提交改进提按CIP：如果社区的任务你已经游刃有余，那么做点有挑战的事吧！你可以从WeCross设计的层面提出思考，然后在Issue中提一个改进提案[CIP](https://github.com/WeCross/wiki/%E6%94%B9%E8%BF%9B%E6%8F%90%E6%A1%88)，和社区开发者分享、讨论你的提案，并在社区统一共识后，一起完成开发。
 
