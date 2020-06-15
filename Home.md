@@ -8,7 +8,7 @@ WeCross是完全开源的区块链跨链协作平台，致力于跨行业、机�
 
 WeCross主要包含四个[核心功能模块](https://github.com/WeCross/wiki/%E9%A1%B9%E7%9B%AE%E6%A8%A1%E5%9D%97)，分别是通用区块链接口(UBI)、异构链互联协议(HIP)、可信事务机制(TTM)和多边跨域互联(MIG)。更多信息请参阅[白皮书](https://mp.weixin.qq.com/s/w0APEAonFXbOoinMJipPAA)。
 
-当然，“百闻不如一见，百见不如一干”！最高效的熟悉WeCross的方式还是使用它，在具体场景中摸清相关模块的门路。目前，WeCross 更新至v1.0.0-rc2，体验可参照[技术文档](https://wecross.readthedocs.io/zh_CN/latest/)。
+当然，“百闻不如一见，百见不如一干”！最高效的熟悉WeCross的方式还是使用它，在具体场景中摸清相关模块的门路。体验和使用教程可参照[技术文档](https://wecross.readthedocs.io/zh_CN/latest/)。
 
 ### 社区资源
 
