@@ -40,7 +40,7 @@ WeCross主要包含四个[核心功能模块](https://github.com/WeCross/wiki/%E
 
 **每一次陪伴都值得感激**。社区感谢每一位见证WeCross成长的开发者和用户，并为每一个贡献者提供专属的纪念品(神秘.JPG)。同时，参与[社区活动](https://github.com/WeCross/wiki/%E7%A4%BE%E5%8C%BA%E6%B4%BB%E5%8A%A8)也有机会获得礼品等福利。
 
-**每一份付出都值得铭记**。社区公开维护一个[贡献榜]()记录曾参与和帮助WeCross建设的社区贡献者。榜单见证了每一位贡献者成长的轨迹，也留下了WeCross不断迭代发展的烙印。
+**每一份付出都值得铭记**。社区公开维护一个贡献榜记录曾参与和帮助WeCross建设的社区贡献者。榜单见证了每一位贡献者成长的轨迹，也留下了WeCross不断迭代发展的烙印。
 
 **每一个约定都值得坚守**。为了让用户的诉求得到清晰而充分地表达，为了让开发者更高效便捷地参与WeCross建设，社区协作制定了[PR规范](https://github.com/WeCross/wiki/%E8%B4%A1%E7%8C%AE%E4%BB%A3%E7%A0%81#pr%E8%A7%84%E8%8C%83)，[代码规范](https://github.com/WeCross/wiki/%E8%B4%A1%E7%8C%AE%E4%BB%A3%E7%A0%81#%E4%BB%A3%E7%A0%81%E8%A7%84%E8%8C%83)，[测试规范](https://github.com/WeCross/wiki/%E8%B4%A1%E7%8C%AE%E4%BB%A3%E7%A0%81#%E6%B5%8B%E8%AF%95%E8%A7%84%E8%8C%83)，[改进提案(CIP)规范](https://github.com/WeCross/wiki/%E6%94%B9%E8%BF%9B%E6%8F%90%E6%A1%88)等社区规约，欢迎大家一起遵守和完善。
 
