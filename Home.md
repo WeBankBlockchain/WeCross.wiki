@@ -17,9 +17,11 @@ WeCross主要包含四个[核心功能模块](https://github.com/WeCross/wiki/%E
 社区资源来自开发者，用于开发者，如果你遇到问题，这些资源可以带你快速找到答案。社区也欢迎你在解决问题之后，将经验化成资源回馈社区，以飨更多开发者。
 
 - 交流群：如在实操方面遇到阻碍或想和开发者们随时随地交流，那么加群、加群、加群，群里的“老司机”很乐意为你提供解答和支持。
+
 ![](https://github.com/WeBankFinTech/WeCross/blob/master/docs/images/assistant.png)
 
 - 公众号：及时掌握项目动态、了解版本更新信息、阅读来自社区的精彩文章，以及查阅近期活动安排。
+
 ![](https://github.com/WeBankFinTech/WeCross/blob/master/docs/images/account.png)
 
 - 社区活动：社区不定期举办各类型交流活动，你可以来[Meetup](https://mp.weixin.qq.com/s/X91tRrYudrFUVavig4koaQ)上和社区开发者深度讨论技术，极速提高技术能力；可以花36小时在Hackathon赛场上和开发者们进行代码的创意角逐，收获一份“秃然”的革命友谊；可以参加WeCross社区例会，为开发进程建言献策，并找到合适的切入点，一起参与WeCross项目的建设。
