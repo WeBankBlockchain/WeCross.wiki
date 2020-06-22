@@ -6,7 +6,7 @@
 
 WeCross是完全开源的区块链跨链协作平台，致力于跨行业、机构和地域的跨区块链信任传递以及商业合作，实现同\异构区块链系统之间安全可信地互操作，目前已支持[FISCO BCOS](https://github.com/FISCO-BCOS/FISCO-BCOS)、[Hyperledger Fabric](https://github.com/hyperledger/fabric)等主流开源区块链。
 
-WeCross主要包含四个[核心功能模块](https://github.com/WeCross/wiki/%E9%A1%B9%E7%9B%AE%E6%A8%A1%E5%9D%97)，分别是通用区块链接口(UBI)、异构链互联协议(HIP)、可信事务机制(TTM)和多边跨域互联(MIG)。更多信息请参阅[白皮书](https://mp.weixin.qq.com/s/w0APEAonFXbOoinMJipPAA)。
+WeCross主要包含四个[核心功能模块](https://github.com/WeBankFinTech/WeCross/wiki/%E9%A1%B9%E7%9B%AE%E6%A8%A1%E5%9D%97)，分别是通用区块链接口(UBI)、异构链互联协议(HIP)、可信事务机制(TTM)和多边跨域互联(MIG)。更多信息请参阅[白皮书](https://mp.weixin.qq.com/s/w0APEAonFXbOoinMJipPAA)。
 
 当然，“百闻不如一见，百见不如一干”！最高效的熟悉WeCross的方式还是使用它，在具体场景中摸清相关模块的门路。体验和使用教程可参照[技术文档](https://wecross.readthedocs.io/zh_CN/latest/)。
 
@@ -42,6 +42,6 @@ WeCross主要包含四个[核心功能模块](https://github.com/WeCross/wiki/%E
 
 **每一份付出都值得铭记**。社区公开维护一个贡献榜记录曾参与和帮助WeCross建设的社区贡献者。榜单见证了每一位贡献者成长的轨迹，也留下了WeCross不断迭代发展的烙印。
 
-**每一个约定都值得坚守**。为了让用户的诉求得到清晰而充分地表达，为了让开发者更高效便捷地参与WeCross建设，社区协作制定了[PR规范](https://github.com/WeBankFinTech/WeCross/wiki/%E8%B4%A1%E7%8C%AE%E4%BB%A3%E7%A0%81#pr%E8%A7%84%E8%8C%83)，[代码规范](https://github.com/WeBankFinTech/WeCross/wiki/%E8%B4%A1%E7%8C%AE%E4%BB%A3%E7%A0%81#%E4%BB%A3%E7%A0%81%E8%A7%84%E8%8C%83)，[测试规范](https://github.com/WeCross/wiki/%E8%B4%A1%E7%8C%AE%E4%BB%A3%E7%A0%81#%E6%B5%8B%E8%AF%95%E8%A7%84%E8%8C%83)，[改进提案(CIP)规范](https://github.com/WeBankFinTech/WeCross/wiki/%E6%94%B9%E8%BF%9B%E6%8F%90%E6%A1%88)等社区规约，欢迎大家一起遵守和完善。
+**每一个约定都值得坚守**。为了让用户的诉求得到清晰而充分地表达，为了让开发者更高效便捷地参与WeCross建设，社区协作制定了[PR规范](https://github.com/WeBankFinTech/WeCross/wiki/%E8%B4%A1%E7%8C%AE%E4%BB%A3%E7%A0%81#pr%E8%A7%84%E8%8C%83)，[代码规范](https://github.com/WeBankFinTech/WeCross/wiki/%E8%B4%A1%E7%8C%AE%E4%BB%A3%E7%A0%81#%E4%BB%A3%E7%A0%81%E8%A7%84%E8%8C%83)，[测试规范](https://github.com/WeBankFinTech/WeCross/wiki/%E8%B4%A1%E7%8C%AE%E4%BB%A3%E7%A0%81#%E6%B5%8B%E8%AF%95%E8%A7%84%E8%8C%83)，[改进提案(CIP)规范](https://github.com/WeBankFinTech/WeCross/wiki/%E6%94%B9%E8%BF%9B%E6%8F%90%E6%A1%88)等社区规约，欢迎大家一起遵守和完善。
 
 正如WeCross[白皮书](https://mp.weixin.qq.com/s/w0APEAonFXbOoinMJipPAA)所言，“风起于青萍之末，一场围绕区块链技术的变革正在徐徐拉开帷幕。与一个具备无限潜力的趋势共同成长，现在，正是最好的时节”。期待更多开发者和WeCross社区并肩同行！
