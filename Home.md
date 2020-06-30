@@ -32,7 +32,7 @@ WeCross主要包含四个[核心功能模块](https://github.com/WeBankFinTech/W
 
 - 领取可以完成的任务：社区在Issue中提供了一些容易上手的任务，标记为`help wanted`标签，你可以从中领取合适的任务，尝试完成开发，并按照[指引](https://github.com/WeBankFinTech/WeCross/wiki/%E8%B4%A1%E7%8C%AE%E4%BB%A3%E7%A0%81)提交代码。
 
-- 提交改进提按CIP：如果社区的任务你已经游刃有余，那么做点有挑战的事吧！你可以从WeCross设计的层面提出思考，然后在Issue中提一个改进提案[CIP](https://github.com/WeBankFinTech/WeCross/wiki/%E6%94%B9%E8%BF%9B%E6%8F%90%E6%A1%88)，和社区开发者分享、讨论你的提案，并在社区统一共识后，一起完成开发。
+- 提交改进提案CIP：如果社区的任务你已经游刃有余，那么做点有挑战的事吧！你可以从WeCross设计的层面提出思考，然后在Issue中提一个改进提案[CIP](https://github.com/WeBankFinTech/WeCross/wiki/%E6%94%B9%E8%BF%9B%E6%8F%90%E6%A1%88)，和社区开发者分享、讨论你的提案，并在社区统一共识后，一起完成开发。
 
 - 分享开发心得：他山之石可以攻玉，经过充分沉淀的你可以写文章，分享任何你觉得有助于其他开发者的经验和知识，文章会署名发表在微众银行区块链公众号。
 
