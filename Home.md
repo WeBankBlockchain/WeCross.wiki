@@ -10,6 +10,10 @@ WeCross主要包含四个[核心功能模块](https://github.com/WeBankFinTech/W
 
 当然，“百闻不如一见，百见不如一干”！最高效的熟悉WeCross的方式还是使用它，在具体场景中摸清相关模块的门路。体验和使用教程可参照[技术文档](https://wecross.readthedocs.io/zh_CN/latest/)。
 
+### 社区动态
+
+社区会不间断的组织相关活动，进入[社区动态](https://github.com/WeBankBlockchain/WeCross/wiki/%E7%A4%BE%E5%8C%BA%E5%8A%A8%E6%80%81)，了解当前活动。
+
 ### 社区资源
 
 社区是促进WeCross稳步发展的关键支撑，是推进WeCross研发进程的中坚力量，也是汇聚了所有开发者集体智慧的大本营。WeCross的开发、维护、运营都由社区协作完成。
