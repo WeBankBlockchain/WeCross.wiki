@@ -1,0 +1,1 @@
+![](https://github.com/WeBankBlockchain/WeCross/blob/master/docs/images/menu_logo_wecross.png?raw=true)
