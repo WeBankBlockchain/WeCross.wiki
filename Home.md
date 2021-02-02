@@ -4,10 +4,10 @@
 
 ### 即将到来
 
-1. :star: Meetup：可信接入外部服务，项目启动（2021年2月6日：10:00 - 11:00）
+1. :star: **Meetup：可信接入外部服务，项目启动（2021年2月6日：10:00 - 11:00）**
    * 分享：基于TLS的预言机系列技术探讨 -- shawn 
    * 讨论：可信接入外部服务的需求、方案脑暴
-2. :star: Meetup：Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配，项目启动（2021年，年后开展）
+2. :star: **Meetup：Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配，项目启动（2021年，年后开展）**
    * 分享：WeCross区块链插件设计与实现
    * 讨论：Fabric1.4插件实现，Fabric 2.0 插件实现方案初步讨论
 3. Project：Go SDK项目启动（2021年）
