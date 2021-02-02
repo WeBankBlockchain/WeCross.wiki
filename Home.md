@@ -28,7 +28,9 @@
 
 ## 项目动态
 
-### FISCO BCOS 跨链兴趣小组：CC-SIG
+### :grinning: FISCO BCOS 跨链兴趣小组：CC-SIG 
+
+跨链兴趣小组（Cross-Chain Special Interest Group），是一个围绕WeCross的跨链爱好者聚集地，其中不乏跨链meetup分享，前沿技术探索，跨链项目开发落地等内容。
 
 **Projects**
 
@@ -41,7 +43,7 @@
   * 外部服务信任注入（接受报名，成为主导者）
   * 企业以太坊接入（接受报名，成为主导者）
 
-:smirk: **有想法？想发起更多项目？想获取社区开发者支持？请直接联系小助手**
+:smirk: **想参与其中？请直接联系小助手**
 
 
 
