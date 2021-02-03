@@ -10,7 +10,7 @@
 2. :star: **Meetup：Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配，项目启动（2021年，过年后开展）**
    * 分享：WeCross区块链插件设计与实现
    * 讨论：Fabric1.4插件实现，Fabric 2.0 插件实现方案初步讨论
-3. Project：Go SDK项目启动（2021年）
+3. Meetup：Go SDK项目启动（2021年）
 4. Meetup：跨链平台总体架构设计（日期：待定） 
 5. Meetup：跨链路由的实现（日期：待定）
 6. :star: Meetup：跨链互信机制（日期：待定）
