@@ -4,14 +4,14 @@
 
 ### 即将到来
 
-1. :star: **Meetup：Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配，项目启动（2021年，过年后开展）**
+1. :star: **Meetup：Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配，项目启动（2021年2月27日：10:00 - 11:00）**
    * 分享1：WeCross跨链平台总体架构设计
    * 分享2：WeCross区块链插件设计与实现
    * 讨论：Fabric1.4插件实现，Fabric 2.0 插件实现方案初步讨论
-2. Meetup：Go SDK项目启动（2021年）
-3. :star: **Meetup：可信接入外部服务，方案讨论（2021年，过年后开展）**
-   * 分享：Truora 预言机实现原理及使用 -- 硕彦
+2. :star: **Meetup：可信接入外部服务，方案讨论（2021年3月3日：19:30 - 20:30）**
+   * 分享：Truora 预言机介绍 -- 硕彦
    * 讨论：需求、方案第二次讨论
+3. Meetup：Go SDK项目启动（2021年）
 4. :star: Meetup：跨链互信机制（日期：待定）
 
 ### 历史活动
