@@ -4,8 +4,9 @@
 
 ### 即将到来
 
-1. Meetup：Go SDK项目启动（2021年）
-2. :star: Meetup：跨链互信机制（日期：待定）
+1. 自动化部署工具之Ansible for WeCross介绍（2021年3月27日：10:00 - 11:00）
+2. Meetup：Go SDK项目启动（2021年）
+3. :star: Meetup：跨链互信机制（日期：待定）
 
 ### 历史活动
 
