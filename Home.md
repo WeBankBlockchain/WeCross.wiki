@@ -44,7 +44,7 @@
 **Projects**
 
 * 进行中项目
-  * :star: Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配（组建阶段）
+  * :star: Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配（方案讨论阶段）
   * :star: 可信接入外部服务（方案讨论阶段）
   * :star: WeCross Go SDK（组建阶段）
 
