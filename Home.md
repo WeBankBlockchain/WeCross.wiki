@@ -4,8 +4,10 @@
 
 ### 即将到来
 
-1. Meetup：Go SDK项目启动（暂定：2021年4月10日）
-2. :star: Meetup：跨链互信机制（日期：待定）
+1. Meetup：Go SDK项目启动（2021年4月10日）
+2. Meetup：Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配，开发任务Task讨论
+3. Meetup：可信接入外部服务，预言机整合方案讨论
+4. :star: Meetup：跨链互信机制
 
 ### 历史活动
 
