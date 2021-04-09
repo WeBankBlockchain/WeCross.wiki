@@ -5,6 +5,8 @@
 ### 即将到来
 
 1. :star: Meetup：Go SDK项目启动（2021年4月10日：10:00 - 11:00）
+   * 分享：WeCross Java DK 的原理及实现 -- shawn
+   * 讨论：WeCross Go SDK 项目开展事项
 2. Meetup：Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配，开发任务Task讨论
 3. Meetup：可信接入外部服务，预言机整合方案讨论
 4. Meetup：跨链互信机制
@@ -12,8 +14,8 @@
 ### 历史活动
 
 **Meetup-1：FISCO BCOS CC-SIG 启动会（2021年1月30日：10:00 - 11:00）**
-   * 跨链的现状与展望 - 莫楠
-   * CC-SIG 开展方式介绍 - JimmyShi22
+   * 跨链的现状与展望 -- 莫楠
+   * CC-SIG 开展方式介绍 -- JimmyShi22
    * 组员交流，收集组员意向
 
 **Meetup-2：可信接入外部服务，项目启动（2021年2月6日：10:00 - 11:00）**
