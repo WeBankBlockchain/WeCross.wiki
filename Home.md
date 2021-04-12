@@ -4,12 +4,9 @@
 
 ### 即将到来
 
-1. :star: Meetup：Go SDK项目启动（2021年4月10日：10:00 - 11:00）
-   * 分享：WeCross Java DK 的原理及实现 -- shawn
-   * 讨论：WeCross Go SDK 项目开展事项
-2. Meetup：Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配，开发任务Task讨论（暂定：2021年4月17日）
-3. Meetup：可信接入外部服务，预言机整合方案讨论（暂定：2021年4月24日）
-4. Meetup：跨链互信机制
+1. Meetup：Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配，开发任务Task讨论（暂定：2021年4月17日）
+2. Meetup：可信接入外部服务，预言机整合方案讨论（暂定：2021年4月24日）
+3. Meetup：跨链互信机制
 
 ### 历史活动
 
@@ -36,6 +33,10 @@
    * 分享：走读项目预览版源码 -- 李海滨、付佳金
    * 分享：介绍项目设计思路、适配场景、以及开发路线图 -- 李海滨、付佳金
    * 讨论：探讨项目可行性和改进思路 
+
+**Meetup-6：Go SDK项目启动（2021年4月10日：10:00 - 11:00）**
+   * 分享：WeCross Java DK 的原理及实现 -- shawn
+   * 讨论：WeCross Go SDK 项目开展事项
 
 ## 项目动态
 
