@@ -5,7 +5,9 @@
 ### 即将到来
 
 1. Meetup：Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配，开发任务Task讨论（2021年4月20日：20:00-21:00）
-2. Meetup：可信接入外部服务，预言机整合方案讨论（暂定：2021年4月24日）
+2. Meetup：可信接入外部服务，区块链随机数讨论（暂定：2021年4月24日）
+   * 分享：Truora VRF 功能介绍
+   * 讨论：Truora + WeCross 跨链预言机方案讨论
 3. Meetup：跨链互信机制
 
 ### 历史活动
