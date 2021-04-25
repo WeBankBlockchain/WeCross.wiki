@@ -4,10 +4,8 @@
 
 ### 即将到来
 
-1. Meetup：Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配，开发任务讨论（开发人员会议，2021年4月20日：20:00-21:00）
-2. Meetup：可信接入外部服务，区块链随机数讨论（2021年4月24日：10:00-11:00）
-   * 分享：Truora VRF 功能介绍
-   * 讨论：Truora + WeCross 跨链预言机方案讨论
+1. Meetup：Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配，开发任务讨论（开发人员会议，暂定2021年5月初）
+2. Meetup：可信接入外部服务方案讨论
 3. Meetup：跨链互信机制
 
 ### 历史活动
@@ -27,7 +25,7 @@
    * 讨论：Fabric1.4插件实现，Fabric 2.0 插件实现方案初步讨论
 
 **Meetup-4：可信接入外部服务，方案讨论（2021年3月3日：19:30 - 20:30）**
-   * 分享：Truora 预言机介绍 -- 硕彦
+   * 分享：Truora 预言机介绍 -- 何硕彦
    * 分享：基于Truora的自动抽奖系统项目介绍 -- 向彪
    * 讨论：需求、方案第二次讨论
 
@@ -40,6 +38,13 @@
    * 分享：WeCross Java DK 的原理及实现 -- shawn
    * 讨论：WeCross Go SDK 项目开展事项
 
+**Meetup-7：Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配，开发任务讨论（开发人员会议，2021年4月20日：20:00-21:00）**
+   * 讨论：WeCross Fabric2 Stub 项目开发内容及分工
+
+**Meetup-8：可信接入外部服务，区块链随机数讨论（2021年4月24日：10:00-11:00）**
+   * 分享：Truora VRF 功能介绍 -- 何硕彦
+   * 讨论：Truora + WeCross 跨链预言机方案讨论
+
 ## 项目动态
 
 ### :grinning: FISCO BCOS 跨链兴趣小组：CC-SIG 
@@ -49,9 +54,9 @@
 **Projects**
 
 * 进行中项目
-  * :star: Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配（方案讨论阶段）
+  * :star: Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配（开发阶段）
   * :star: 可信接入外部服务（方案讨论阶段）
-  * :star: WeCross Go SDK（组建阶段）
+  * :star: WeCross Go SDK（开发阶段）
 
 * 规划中项目
   * 外部服务信任注入（接受报名，成为主导者）
