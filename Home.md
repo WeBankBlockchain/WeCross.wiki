@@ -47,7 +47,7 @@
    * 分享：Truora VRF 功能介绍 -- 何硕彦
    * 讨论：Truora + WeCross 跨链预言机方案讨论
 
-**Meetup-9：Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配，开发任务讨论（开发人员会议，暂定2021年5月26日）**
+**Meetup-9：Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配，开发任务讨论（开发人员会议，2021年5月26日）**
    * 讨论：WeCross Fabric2 Stub 项目开发内容及分工 
 
 ## 项目动态
