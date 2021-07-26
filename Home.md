@@ -4,10 +4,7 @@
 
 ### 即将到来
 
-1. Meetup：跨链账户方案解析（2021年7月18日：10:00 - 11:00）
-   * 分享：WeCross跨链账户方案原理 -- 王章
-   * 分享：WeCross跨链账户方案代码走读 -- 王章
-
+1. Meetup：跨链信任机制
 2. Meetup：可信接入外部服务方案讨论
 
 ### 历史活动
@@ -54,6 +51,10 @@
    * 分享：浅谈区块链治理 -- 毛嘉宇
    * 讨论：跨链治理方案讨论
 
+**Meetup-11：跨链账户方案解析（2021年7月18日：10:00 - 11:00）**
+   * 分享：WeCross跨链账户方案原理 -- 王章
+   * 讨论：WeCross跨链账户方案讨论 -- 王章
+
 ## 项目动态
 
 ### :grinning: FISCO BCOS 跨链兴趣小组：CC-SIG 
@@ -63,7 +64,7 @@
 **Projects**
 
 * 进行中项目
-  * :star: Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配（开发阶段）
+  * :star: Hyperledger Fabric 2.0 与 FISCO BCOS跨链适配（测试阶段）
   * :star: 可信接入外部服务（方案讨论阶段）
   * :star: WeCross Go SDK（开发阶段）
 
